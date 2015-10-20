@@ -8,4 +8,4 @@ This page includes everything related or unrelated to Code for Seoul
 
 #### [활동가목록(List of CfS Hackers)](list_of_hackers)
 
-#### [레퍼런스(References)](references)
+#### [참조 목록(References)](references)
